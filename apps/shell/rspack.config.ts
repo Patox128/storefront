@@ -64,7 +64,10 @@ export default defineConfig((_env, argv) => {
     },
     plugins: [
       isDev && new ReactRefreshRspackPlugin(),
-      new rspack.HtmlRspackPlugin({ template: './index.html' }),
+      new rspack.HtmlRspackPlugin({
+        template: './index.html',
+        publicPath: '/',
+      }),
       new ModuleFederationPlugin({
         name: NAME,
         // No build-time `remotes:` block - registered at runtime in
