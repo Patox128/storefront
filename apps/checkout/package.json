@@ -17,9 +17,11 @@
     "@rspack/core": "^2.0.3",
     "@rspack/dev-server": "2.0.1",
     "@rspack/plugin-react-refresh": "^2.0.0",
+    "@tailwindcss/webpack": "4.3.5",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "react-refresh": "~0.14.0",
+    "tailwindcss": "4.3.5",
     "typescript": "~6.0.3"
   }
 }

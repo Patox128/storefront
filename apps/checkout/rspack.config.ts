@@ -38,6 +38,11 @@ export default defineConfig((_env, argv) => {
     module: {
       rules: [
         {
+          test: /\.css$/i,
+          type: 'css',
+          use: ['@tailwindcss/webpack'],
+        },
+        {
           test: /\.(j|t)sx?$/,
           exclude: [/node_modules/],
           use: {
