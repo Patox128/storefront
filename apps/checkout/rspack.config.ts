@@ -76,6 +76,7 @@ export default defineConfig((_env, argv) => {
         filename: 'remoteEntry.js',
         exposes: {
           './App': './src/App.tsx',
+          './BuyButton': './src/BuyButton.tsx',
         },
         shared: ['react', 'react-dom'],
       }),
