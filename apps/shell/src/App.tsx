@@ -56,14 +56,20 @@ function ProductPage() {
 export function App() {
   return (
     <>
-      <header>
-        <h1>shell</h1>
-        <nav>
-          <Link to="/">Home</Link>{' | '}
-          <Link to="/products/1">Product 1</Link>
-        </nav>
+      <header className="bg-slate-900 text-white">
+        <div className="mx-auto max-w-5xl px-6 py-4">
+          <h1 className="text-2xl font-bold">shell</h1>
+          <nav className="mt-2 flex gap-4">
+            <Link className="underline" to="/">
+              Home
+            </Link>
+            <Link className="underline" to="/products/1">
+              Product 1
+            </Link>
+          </nav>
+        </div>
       </header>
-      <main>
+      <main className="mx-auto max-w-5xl px-6 py-8">
         <Routes>
           <Route path="/" element={<p>Select a product to get started.</p>} />
           <Route path="/products/1" element={<ProductPage />} />
