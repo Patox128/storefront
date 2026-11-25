@@ -39,14 +39,14 @@ const CartCounter = lazyProvider('checkout', 'CartCounter');
 
 function ProductPage() {
   return (
-    <>
+    <div className="grid grid-cols-1 items-start gap-6 md:grid-cols-2">
       <ProviderBoundary name="product">
         <ProviderProduct />
       </ProviderBoundary>
       <ProviderBoundary name="inspire">
         <ProviderInspire />
       </ProviderBoundary>
-    </>
+    </div>
   );
 }
 
