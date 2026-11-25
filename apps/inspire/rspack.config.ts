@@ -37,6 +37,7 @@ export default defineConfig((_env, argv) => {
     resolve: { extensions: ['...', '.ts', '.tsx', '.jsx'] },
     module: {
       rules: [
+        { test: /\.css$/i, type: 'css' },
         {
           test: /\.(j|t)sx?$/,
           exclude: [/node_modules/],

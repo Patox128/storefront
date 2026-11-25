@@ -1,0 +1,50 @@
+.inspire-recommendations {
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  background: #f1f5f9;
+  color: #0f172a;
+  font-family: system-ui, sans-serif;
+}
+
+.inspire-recommendations h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.inspire-recommendations ul {
+  display: grid;
+  gap: 0.75rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.inspire-recommendations li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  background: white;
+}
+
+.inspire-recommendations img {
+  display: block;
+  flex: none;
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 0.25rem;
+  object-fit: contain;
+  background: #f8fafc;
+}
+
+.inspire-recommendations h3,
+.inspire-recommendations p {
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.inspire-recommendations h3 {
+  font-weight: 600;
+}
