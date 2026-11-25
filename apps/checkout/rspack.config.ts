@@ -84,7 +84,11 @@ export default defineConfig((_env, argv) => {
           './BuyButton': './src/BuyButton.tsx',
           './CartCounter': './src/CartCounter.tsx',
         },
-        shared: ['react', 'react-dom'],
+        shared: {
+          react: {},
+          'react-dom': {},
+          '@storefront/shared': { singleton: true, requiredVersion: '0.0.1' },
+        },
       }),
       new NxReadySignalPlugin(),
     ].filter(Boolean),

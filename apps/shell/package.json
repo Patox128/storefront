@@ -7,6 +7,7 @@
     "build": "rspack build --mode=production"
   },
   "dependencies": {
+    "@storefront/shared": "workspace:*",
     "@module-federation/enhanced": "^2.4.0",
     "@module-federation/runtime": "^2.4.0",
     "react": "^19.0.0",

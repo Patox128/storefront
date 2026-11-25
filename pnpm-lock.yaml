@@ -191,6 +191,12 @@ importers:
         specifier: 6.30.3
         version: 6.30.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
     devDependencies:
+      '@babel/core':
+        specifier: ^7.14.5
+        version: 7.29.13(supports-color@8.1.1)
+      '@babel/preset-react':
+        specifier: ^7.14.5
+        version: 7.29.7(@babel/core@7.29.13(supports-color@8.1.1))(supports-color@8.1.1)
       '@eslint/js':
         specifier: ^9.8.0
         version: 9.39.5
@@ -323,6 +329,9 @@ importers:
       '@module-federation/enhanced':
         specifier: ^2.4.0
         version: 2.9.3(@rspack/core@2.0.4(@module-federation/runtime-tools@2.9.3)(@swc/helpers@0.5.24))(typescript@6.0.3)(webpack@5.111.0(@swc/core@1.15.47(@swc/helpers@0.5.24))(lightningcss@1.33.0)(postcss@8.5.33))
+      '@storefront/shared':
+        specifier: workspace:*
+        version: link:../../libs/shared
       react:
         specifier: ^19.0.0
         version: 19.3.1
@@ -409,6 +418,9 @@ importers:
       '@module-federation/enhanced':
         specifier: ^2.4.0
         version: 2.9.3(@rspack/core@2.0.4(@module-federation/runtime-tools@2.9.3)(@swc/helpers@0.5.24))(typescript@6.0.3)(webpack@5.111.0(@swc/core@1.15.47(@swc/helpers@0.5.24))(lightningcss@1.33.0)(postcss@8.5.33))
+      '@storefront/shared':
+        specifier: workspace:*
+        version: link:../../libs/shared
       react:
         specifier: ^19.0.0
         version: 19.3.1
@@ -458,6 +470,9 @@ importers:
       '@module-federation/runtime':
         specifier: ^2.4.0
         version: 2.9.3
+      '@storefront/shared':
+        specifier: workspace:*
+        version: link:../../libs/shared
       react:
         specifier: ^19.0.0
         version: 19.3.1
@@ -501,6 +516,8 @@ importers:
       typescript:
         specifier: ~6.0.3
         version: 6.0.3
+
+  libs/shared: {}
 
 packages:
 

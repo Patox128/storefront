@@ -82,7 +82,11 @@ export default defineConfig((_env, argv) => {
         exposes: {
           './App': './src/App.tsx',
         },
-        shared: ['react', 'react-dom'],
+        shared: {
+          react: {},
+          'react-dom': {},
+          '@storefront/shared': { singleton: true, requiredVersion: '0.0.1' },
+        },
       }),
       new NxReadySignalPlugin(),
     ].filter(Boolean),

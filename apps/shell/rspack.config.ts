@@ -72,7 +72,11 @@ export default defineConfig((_env, argv) => {
         name: NAME,
         // No build-time `remotes:` block - registered at runtime in
         // src/mf.ts at module load time.
-        shared: ['react', 'react-dom'],
+        shared: {
+          react: {},
+          'react-dom': {},
+          '@storefront/shared': { singleton: true, requiredVersion: '0.0.1' },
+        },
       }),
       new NxReadySignalPlugin(),
     ].filter(Boolean),
