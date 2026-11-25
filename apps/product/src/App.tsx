@@ -2,6 +2,9 @@ import { Suspense } from 'react';
 import { BuyButton } from './checkout';
 import './styles.css';
 
+const backpackPhoto = new URL('./assets/trail-backpack.png', import.meta.url)
+  .href;
+
 // Exposed by the federation plugin as 'product/App'.
 // Consumers render it lazily via `lazyProvider('product', 'App')`.
 export function App() {
@@ -10,23 +13,28 @@ export function App() {
       className="rounded-xl bg-emerald-50 p-6 text-emerald-950"
       data-testid="product"
     >
-      <svg
-        className="block w-full rounded-lg bg-emerald-100"
-        viewBox="0 0 360 200"
-        role="img"
-        aria-label="Illustration of a dark green backpack"
-      >
-        <circle cx="180" cy="100" r="74" fill="#a7f3d0" />
-        <path
-          d="M162 64v-9a18 18 0 0 1 36 0v9"
-          fill="none"
-          stroke="#064e3b"
-          strokeWidth="8"
+      <figure className="m-0">
+        <img
+          className="block h-64 w-full rounded-lg bg-emerald-100 object-contain"
+          src={backpackPhoto}
+          alt="Green backpack with a front pocket"
+          width={500}
+          height={742}
         />
-        <rect x="126" y="58" width="108" height="112" rx="24" fill="#065f46" />
-        <rect x="140" y="112" width="80" height="44" rx="12" fill="#047857" />
-        <path d="M151 123h58" stroke="#a7f3d0" strokeWidth="3" />
-      </svg>
+        <figcaption className="mt-1 text-xs">
+          Photo:{' '}
+          <a
+            className="underline"
+            href="https://commons.wikimedia.org/wiki/File:Green_backpack.png"
+          >
+            Taylor
+          </a>
+          {' · '}
+          <a className="underline" href="https://creativecommons.org/licenses/by-sa/4.0/">
+            CC BY-SA 4.0
+          </a>
+        </figcaption>
+      </figure>
       <h2 className="mt-4 mb-0 text-2xl font-bold">Trail Backpack</h2>
       <p className="mt-2 mb-0">
         A lightweight 20-liter backpack with a padded laptop sleeve and an
