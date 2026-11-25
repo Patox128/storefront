@@ -81,6 +81,7 @@ export default defineConfig((_env, argv) => {
         filename: 'remoteEntry.js',
         exposes: {
           './App': './src/App.tsx',
+          './Catalog': './src/Catalog.tsx',
         },
         shared: {
           react: {},

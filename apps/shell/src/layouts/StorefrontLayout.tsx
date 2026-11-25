@@ -24,9 +24,6 @@ export function StorefrontLayout() {
             <Link className="underline" to="/">
               Home
             </Link>
-            <Link className="underline" to="/products/1">
-              Product 1
-            </Link>
           </nav>
         </div>
       </header>
