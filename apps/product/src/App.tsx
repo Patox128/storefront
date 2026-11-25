@@ -41,7 +41,10 @@ export function App() {
         easy-access front pocket.
       </p>
       <p className="mt-3 mb-0 text-xl font-semibold">US$ 49.00</p>
-      <div className="mt-4">
+      <div className="mt-4 rounded-lg border-2 border-dashed border-blue-700 p-3">
+        <p className="mt-0 mb-2 text-xs font-bold tracking-wide text-blue-800">
+          MFE Checkout
+        </p>
         <Suspense fallback={<p>Loading checkout...</p>}>
           <BuyButton />
         </Suspense>
