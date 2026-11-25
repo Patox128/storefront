@@ -35,7 +35,7 @@ class ProviderBoundary extends Component<
 
 const ProviderProduct = lazyProvider('product', 'App');
 const ProviderInspire = lazyProvider('inspire', 'App');
-const ProviderCheckout = lazyProvider('checkout', 'App');
+const CartCounter = lazyProvider('checkout', 'CartCounter');
 
 function ProductPage() {
   return (
@@ -46,9 +46,6 @@ function ProductPage() {
       <ProviderBoundary name="inspire">
         <ProviderInspire />
       </ProviderBoundary>
-      <ProviderBoundary name="checkout">
-        <ProviderCheckout />
-      </ProviderBoundary>
     </>
   );
 }
@@ -58,7 +55,12 @@ export function App() {
     <>
       <header className="bg-slate-900 text-white">
         <div className="mx-auto max-w-5xl px-6 py-4">
-          <h1 className="text-2xl font-bold">shell</h1>
+          <div className="flex items-center justify-between gap-4">
+            <h1 className="text-2xl font-bold">shell</h1>
+            <ProviderBoundary name="checkout">
+              <CartCounter />
+            </ProviderBoundary>
+          </div>
           <nav className="mt-2 flex gap-4">
             <Link className="underline" to="/">
               Home

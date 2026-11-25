@@ -82,6 +82,7 @@ export default defineConfig((_env, argv) => {
         exposes: {
           './App': './src/App.tsx',
           './BuyButton': './src/BuyButton.tsx',
+          './CartCounter': './src/CartCounter.tsx',
         },
         shared: ['react', 'react-dom'],
       }),
