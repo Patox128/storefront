@@ -6,11 +6,11 @@ const CartCounter = lazyProvider('checkout', 'CartCounter');
 
 export function StorefrontLayout() {
   return (
-    <>
+    <div className="m-2 flex min-h-[calc(100dvh-1rem)] flex-col border-2 border-dashed border-slate-500">
       <header className="bg-slate-900 text-white">
         <div className="mx-auto max-w-5xl px-6 py-4">
           <div className="flex items-center justify-between gap-4">
-            <h1 className="text-2xl font-bold">shell</h1>
+            <h1 className="text-2xl font-bold">Shell</h1>
             <div className="rounded-lg border-2 border-dashed border-blue-300 px-3 py-1">
               <p className="text-xs font-bold tracking-wide text-blue-200">
                 MFE Checkout
@@ -27,9 +27,9 @@ export function StorefrontLayout() {
           </nav>
         </div>
       </header>
-      <main className="mx-auto max-w-5xl px-6 py-8">
+      <main className="mx-auto w-full max-w-5xl flex-1 px-6 py-8">
         <Outlet />
       </main>
-    </>
+    </div>
   );
 }
