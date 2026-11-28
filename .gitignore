@@ -5,6 +5,18 @@ dist
 tmp
 out-tsc
 
+.agents
+
+# Impeccable local reviews and machine-specific settings
+**/.impeccable/review/
+**/.impeccable/config.local.json
+
+# Local design and agent workflow records
+/apps/shell/.impeccable/surfaces/
+/apps/shell/PRODUCT.md
+/odd/tasks/
+/skills-lock.json
+
 # Module Federation generated files
 @mf-types/
 .mf/
