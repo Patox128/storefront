@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-26T19:29:49.597Z",
+  "title": "Design System: Trail Store",
+  "extensions": {
+    "colorMeta": {
+      "forest-field": { "role": "primary", "displayName": "Forest Field" },
+      "forest-hover": { "role": "primary", "displayName": "Forest Hover" },
+      "fired-clay": { "role": "secondary", "displayName": "Fired Clay" },
+      "warm-metal": { "role": "secondary", "displayName": "Warm Metal" },
+      "warm-highlight": {
+        "role": "secondary",
+        "displayName": "Warm Highlight"
+      },
+      "oat-paper": { "role": "neutral", "displayName": "Oat Paper" },
+      "stock": { "role": "neutral", "displayName": "Catalog Stock" },
+      "photo-white": { "role": "neutral", "displayName": "Photo White" },
+      "print-ink": { "role": "neutral", "displayName": "Print Ink" },
+      "caption-ink": { "role": "neutral", "displayName": "Caption Ink" },
+      "sage-wash": { "role": "neutral", "displayName": "Sage Wash" },
+      "sage-highlight": { "role": "neutral", "displayName": "Sage Highlight" },
+      "cart-field": { "role": "neutral", "displayName": "Cart Field" },
+      "masthead-rule": { "role": "neutral", "displayName": "Masthead Rule" },
+      "catalog-rule": { "role": "neutral", "displayName": "Catalog Rule" },
+      "stock-rule": { "role": "neutral", "displayName": "Stock Rule" },
+      "sage-rule": { "role": "neutral", "displayName": "Sage Rule" }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Condensed featured product name."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "Condensed Trail Store masthead name."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Catalog section heading."
+      },
+      "title": { "displayName": "Title", "purpose": "Product detail name." },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Shell sans stack and relaxed detail description leading."
+      },
+      "label": { "displayName": "Label", "purpose": "MFE landmark labels." },
+      "nav": { "displayName": "Navigation", "purpose": "Catalog route link." },
+      "buy": { "displayName": "Buy", "purpose": "Checkout button label." }
+    },
+    "shadows": [
+      {
+        "name": "ticket-lift",
+        "value": "0 0.6rem 1.6rem rgb(12 20 13 / 32%)",
+        "purpose": "Separate the featured paper ticket from the cover mat."
+      }
+    ],
+    "motion": [
+      {
+        "name": "press-duration",
+        "value": "125ms",
+        "purpose": "Transform duration for the motion-safe cover link and Buy button."
+      },
+      {
+        "name": "press-easing",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Easing for the motion-safe press transform."
+      },
+      {
+        "name": "press-transform",
+        "value": "scale(0.98)",
+        "purpose": "Cover link: fine pointer and not focus-visible; Buy button: no fine-pointer restriction. Both require no reduced-motion preference."
+      }
+    ],
+    "breakpoints": [
+      { "name": "masthead-row", "value": "36rem" },
+      { "name": "sm", "value": "40rem" },
+      { "name": "md", "value": "48rem" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Featured Detail Link",
+      "kind": "button",
+      "refersTo": "cover-action",
+      "description": "Filled navigation link on the paper ticket; it opens the featured product detail.",
+      "html": "<a class=\"ds-cover-action\" aria-label=\"View Trail Backpack details\" href=\"/product/1\">View Trail Backpack details<svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8h10m-4-4 4 4-4 4\"/></svg></a>",
+      "css": ".ds-cover-action { display: inline-flex; box-sizing: border-box; min-height: 2.75rem; max-width: 100%; align-items: center; gap: 0.5rem; padding: 0.5rem 0.875rem; border-radius: 0.25rem; background: #25372c; color: #f5f1e6; font-weight: 700; text-decoration: none; } .ds-cover-action svg { flex-shrink: 0; } .ds-cover-action:hover { background: #344d3c; } .ds-cover-action:focus-visible { outline: 3px solid #25372c; outline-offset: 3px; } .ds-cover-action:active { background: #1c231e; } @media (prefers-reduced-motion: no-preference) and (pointer: fine) { .ds-cover-action { transition: transform 125ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-cover-action:active:not(:focus-visible) { transform: scale(0.98); } }"
+    },
+    {
+      "name": "Add to Cart",
+      "kind": "button",
+      "refersTo": "button-buy",
+      "description": "Checkout's shared-cart control; this preview shows styling without a cart runtime.",
+      "html": "<button class=\"ds-buy\" type=\"button\">Add to cart</button>",
+      "css": ".ds-buy { box-sizing: border-box; display: inline-flex; min-height: 2.75rem; width: 100%; cursor: pointer; align-items: center; justify-content: center; border: 1px solid #25372c; border-radius: 0.5rem; background: #25372c; color: #f5f1e6; padding: 0.5rem 1rem; text-align: center; font-family: ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'; font-size: 0.875rem; font-weight: 600; line-height: calc(1.25 / 0.875); } .ds-buy:hover { background: #344d3c; } .ds-buy:active { background: #1c231e; } .ds-buy:focus-visible { outline: 2px solid #25372c; outline-offset: 2px; } @media (min-width: 40rem) { .ds-buy { width: auto; } } @media (prefers-reduced-motion: no-preference) { .ds-buy { transition: transform 125ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-buy:active { transform: scale(0.98); } }"
+    },
+    {
+      "name": "Catalog Product Link",
+      "kind": "custom",
+      "refersTo": "product-link",
+      "description": "Underlined Shell link with an inline arrow, as used in catalog cards.",
+      "html": "<a class=\"ds-product-link\" aria-label=\"View Compact Dry Bag details\" href=\"/product/2\">Compact Dry Bag<svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8h10m-4-4 4 4-4 4\"/></svg></a>",
+      "css": ".ds-product-link { display: inline-flex; min-height: 2.75rem; align-items: center; gap: 0.5rem; border-radius: 0.125rem; color: #25372c; font-weight: 700; text-decoration: underline; text-underline-offset: 0.22em; } .ds-product-link svg { flex-shrink: 0; } .ds-product-link:hover { text-decoration-thickness: 2px; } .ds-product-link:focus-visible { outline: 2px solid #25372c; outline-offset: 2px; }"
+    },
+    {
+      "name": "Catalog Navigation",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "The current Catalog route in the forest masthead.",
+      "html": "<nav aria-label=\"Storefront\" class=\"ds-nav\"><a aria-current=\"page\" href=\"/\">Catalog</a></nav>",
+      "css": ".ds-nav { background: #25372c; color: #f5f1e6; border-top: 1px solid #637864; } .ds-nav a { display: inline-flex; min-height: 2.75rem; align-items: center; padding-inline: 0.5rem; color: inherit; font-size: 0.875rem; font-weight: 700; text-decoration: none; text-decoration-thickness: 1px; text-underline-offset: 0.4em; } .ds-nav a:is(:hover, [aria-current='page']) { text-decoration-line: underline; text-decoration-color: #f0a98d; } .ds-nav a:focus-visible { outline: 2px solid #f5f1e6; outline-offset: -2px; } @media (min-width: 36rem) { .ds-nav { border: 0; } }"
+    },
+    {
+      "name": "Catalog Card Details",
+      "kind": "card",
+      "refersTo": "catalog-card",
+      "description": "Card stock, focus border and ruled name/price block; the shipped photograph is not duplicated in this preview.",
+      "html": "<div class=\"ds-card\"><div class=\"ds-card-info\"><a aria-label=\"View Folding Trekking Pole details\" href=\"/product/3\">Folding Trekking Pole<svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 8h10m-4-4 4 4-4 4\"/></svg></a><p>US$ 32.00</p></div></div>",
+      "css": ".ds-card { min-width: 0; padding: 0.75rem; border: 1px solid #cfc8b5; border-radius: 0.75rem; background: #f1ebdc; color: #1c231e; } .ds-card:focus-within { border-color: #25372c; } .ds-card-info { margin-top: 0.625rem; padding-inline: 0.375rem; border-top: 1px solid #cfc8b5; } .ds-card-info a { display: inline-flex; min-height: 2.75rem; align-items: center; gap: 0.5rem; border-radius: 0.125rem; color: #25372c; font-weight: 700; text-decoration: underline; text-underline-offset: 0.22em; } .ds-card-info a svg { flex-shrink: 0; } .ds-card-info a:hover { text-decoration-thickness: 2px; } .ds-card-info a:focus-visible { outline: 2px solid #25372c; outline-offset: 2px; } .ds-card-info p { margin: 0 0 0.25rem; font-weight: 700; font-variant-numeric: tabular-nums; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Expedition Catalog",
+    "overview": "Trail Store reads like a printed outdoor catalog: an uncut gear photograph, a bold product name and a plain price do the selling. Oat paper and forest fields frame the merchandise; thin rules and compact labels organize the page without competing with it.\n\nThe retail surface sits inside a visible microfrontend demo. Dashed outlines and labels identify application ownership; they are technical annotations, not merchandising accents.",
+    "keyCharacteristics": [
+      "Uncropped gear photography on white mats.",
+      "Condensed cover and wordmark typography, with tabular prices.",
+      "Solid retail rules inside clearly labeled dashed application boundaries."
+    ],
+    "rules": [
+      {
+        "name": "The Boundary Rule",
+        "body": "Keep the existing 2px dashed outlines and readable labels as application markers, distinct from the solid retail rules and clay details.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do keep gear fully visible on white and make the name, price and action legible beside or below it.",
+      "Do keep image credits and license links with the existing product and related-product content.",
+      "Do preserve visible keyboard focus and each action's reduced-motion behavior."
+    ],
+    "donts": [
+      "Don't use the dashed MFE outlines as card decoration or treat their utility colors as brand accents.",
+      "Don't imply payment, inventory, shipping, ratings or promotions in the demo cart and catalog."
+    ]
+  }
+}

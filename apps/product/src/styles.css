@@ -1,3 +1,200 @@
 @layer theme, base, components, utilities;
 @import 'tailwindcss/theme.css' layer(theme);
 @import 'tailwindcss/utilities.css' layer(utilities) source('./');
+
+.product-cover {
+  --cover-gutter: clamp(0.75rem, 3.2vw, 2.75rem);
+  display: grid;
+  gap: 0.5rem;
+  padding: var(--cover-gutter);
+  border-radius: 0.5rem;
+  background: #25372c;
+  color: #1c231e;
+}
+
+.product-cover__print {
+  display: grid;
+  padding: clamp(0.6rem, 2vw, 1.25rem);
+  background: #fff;
+}
+
+.product-cover__print img {
+  display: block;
+  width: 100%;
+  height: clamp(11rem, 55vw, 21rem);
+  object-fit: contain;
+}
+
+.product-cover__ticket {
+  position: relative;
+  min-width: 0;
+  padding: clamp(0.875rem, 3vw, 2.25rem);
+  background: #f5f1e6;
+  box-shadow: 0 0.6rem 1.6rem rgb(12 20 13 / 32%);
+}
+
+.product-cover__ticket h2 {
+  margin: 0;
+  font-family: var(--trail-display-font, 'Arial Narrow', system-ui, sans-serif);
+  font-size: clamp(1.75rem, 5.6vw, 5rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 0.98;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.product-cover__ticket p {
+  margin: 0.65rem 0 0;
+  color: #25372c;
+  font-size: clamp(1rem, 2.25vw, 1.5rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.product-cover__action {
+  margin-top: clamp(0.65rem, 1.75vw, 1.25rem);
+  padding-top: clamp(0.65rem, 1.75vw, 1.25rem);
+  border-top: 1px solid #b95332;
+}
+
+.product-cover__action a {
+  display: inline-flex;
+  box-sizing: border-box;
+  min-height: 2.75rem;
+  max-width: 100%;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.875rem;
+  border-radius: 0.25rem;
+  background: #25372c;
+  color: #f5f1e6;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.product-cover__action a:hover {
+  background: #344d3c;
+}
+
+.product-cover__action a:focus-visible {
+  outline: 3px solid #25372c;
+  outline-offset: 3px;
+}
+
+.product-cover__action a:active {
+  background: #1c231e;
+}
+
+@media (prefers-reduced-motion: no-preference) and (pointer: fine) {
+  .product-cover__action a {
+    transition: transform 125ms cubic-bezier(0.23, 1, 0.32, 1);
+  }
+
+  .product-cover__action a:active:not(:focus-visible) {
+    transform: scale(0.98);
+  }
+}
+
+@media (min-width: 48rem) {
+  .product-cover {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 0;
+  }
+
+  .product-cover__print {
+    grid-area: 1 / 1 / 2 / 9;
+    /* Leave the shared track as mat so the ticket never covers the photo. */
+    padding-inline-end: calc(12.5% + 0.75rem);
+  }
+
+  .product-cover__print img {
+    height: clamp(20rem, 36vw, 29rem);
+  }
+
+  .product-cover__ticket {
+    grid-area: 1 / 8 / 2 / -1;
+    align-self: end;
+    margin-block: 1.25rem;
+  }
+}
+
+.product-catalog {
+  margin-block: clamp(1.25rem, 3vw, 2.5rem) 0.5rem;
+  padding: 0 clamp(0.25rem, 1.5vw, 1.125rem) clamp(0.5rem, 1.5vw, 1rem);
+  color: #1c231e;
+}
+
+.product-catalog h2 {
+  margin: 0;
+  padding-block-end: 0.55em;
+  border-bottom: 1px solid #a49f8e;
+  font-size: clamp(1.5rem, 3vw, 2.375rem);
+  font-weight: 750;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+}
+
+.product-catalog__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: clamp(0.75rem, 2vw, 1.5rem);
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.product-catalog__item {
+  min-width: 0;
+  padding: 0.75rem;
+  border: 1px solid #cfc8b5;
+  border-radius: 0.75rem;
+  background: #f1ebdc;
+}
+
+.product-catalog__item:focus-within {
+  border-color: #25372c;
+}
+
+.product-catalog__item img {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  padding: 0.5rem;
+  border-radius: 0.375rem;
+  object-fit: contain;
+  background: #fff;
+}
+
+.product-catalog__info {
+  margin-top: 0.625rem;
+  padding-inline: 0.375rem;
+  border-top: 1px solid #cfc8b5;
+}
+
+.product-catalog__info p {
+  margin: 0 0 0.25rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.product-detail {
+  background: #f1ebdc;
+  color: #1c231e;
+}
+
+.product-detail__title {
+  font-size: clamp(1.625rem, 4vw, 3.25rem);
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+
+.product-detail__caption {
+  color: #4d5849;
+}
+
+.product-detail__checkout {
+  background: #f5f1e6;
+}

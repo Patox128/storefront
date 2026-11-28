@@ -1,15 +1,17 @@
 .inspire-recommendations {
-  padding: 1.5rem;
+  padding: clamp(1rem, 3vw, 1.5rem);
   border-radius: 0.75rem;
-  background: #f1f5f9;
-  color: #0f172a;
+  background: #e9eddf;
+  color: #1c231e;
   font-family: system-ui, sans-serif;
 }
 
 .inspire-recommendations h2 {
   margin: 0;
-  font-size: 1.25rem;
+  font-size: 1.5rem;
   font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
 }
 
 .inspire-recommendations ul {
@@ -22,21 +24,22 @@
 
 .inspire-recommendations li {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 0.75rem;
   padding: 0.75rem;
-  border-radius: 0.5rem;
-  background: white;
+  border: 1px solid #c4cdbd;
+  border-radius: 0.75rem;
+  background: #f5f1e6;
 }
 
 .inspire-recommendations img {
   display: block;
   flex: none;
-  width: 4.5rem;
-  height: 4.5rem;
+  width: clamp(2.75rem, 9vw, 4.5rem);
+  height: clamp(2.75rem, 9vw, 4.5rem);
   border-radius: 0.25rem;
   object-fit: contain;
-  background: #f8fafc;
+  background: white;
 }
 
 .inspire-recommendations h3,
@@ -45,6 +48,36 @@
   font-size: 0.875rem;
 }
 
+.inspire-recommendations li > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
 .inspire-recommendations h3 {
+  font-weight: 700;
+}
+
+.inspire-recommendations p {
+  margin-top: 0.25rem;
+  color: #25372c;
   font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.inspire-recommendations small {
+  display: block;
+  margin-top: 0.375rem;
+  color: #4d5849;
+  font-size: 0.75rem;
+}
+
+.inspire-recommendations a {
+  color: #25372c;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.inspire-recommendations a:focus-visible {
+  outline: 2px solid #25372c;
+  outline-offset: 2px;
 }
