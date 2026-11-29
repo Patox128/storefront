@@ -10,7 +10,10 @@ export const BuyButton = lazy(async () => {
     registerRemotes([
       {
         name: 'checkout',
-        entry: 'http://localhost:8103/remoteEntry.js',
+        entry:
+          process.env.NODE_ENV === 'production'
+            ? 'https://storefront-checkout.pages.dev/remoteEntry.js'
+            : 'http://localhost:8103/remoteEntry.js',
       },
     ]);
     const remote = await loadRemote<{ default: ComponentType }>(
