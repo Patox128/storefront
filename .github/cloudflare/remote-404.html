@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page not found | Trail Store</title>
+    <style>
+      :root {
+        --oat-paper: #f5f1e6;
+        --stock: #f1ebdc;
+        --print-ink: #1c231e;
+        --caption-ink: #4d5849;
+        --stock-rule: #cfc8b5;
+        --forest: #25372c;
+        --forest-hover: #344d3c;
+        --display-font: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+      }
+
+      *, *::before, *::after { box-sizing: border-box; }
+
+      body {
+        display: grid;
+        place-items: center;
+        min-block-size: 100vh;
+        min-block-size: 100svh;
+        margin: 0;
+        padding: clamp(1rem, 5vw, 3rem);
+        background: var(--oat-paper);
+        color: var(--print-ink);
+        font: 1rem / 1.625 system-ui, sans-serif;
+      }
+
+      ::selection { background: var(--forest); color: var(--oat-paper); }
+
+      main {
+        inline-size: min(100%, 40rem);
+        border: 1px solid var(--stock-rule);
+        background: var(--stock);
+      }
+
+      .masthead {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+        padding: 0.625rem clamp(1.25rem, 4vw, 2.5rem);
+        border-block-end: 1px solid var(--stock-rule);
+      }
+
+      .wordmark {
+        font: 700 1.25rem / 1.2 var(--display-font);
+        letter-spacing: -0.02em;
+      }
+
+      .status {
+        color: var(--caption-ink);
+        font-size: 0.75rem;
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+        letter-spacing: 0.025em;
+      }
+
+      .content { padding: clamp(1.25rem, 5vw, 3.5rem) clamp(1.25rem, 4vw, 2.5rem); }
+
+      h1 {
+        margin: 0;
+        font: 700 clamp(2.25rem, 5.6vw, 4rem) / 0.98 var(--display-font);
+        letter-spacing: -0.02em;
+        text-wrap: balance;
+      }
+
+      p {
+        margin: 1rem 0 1.5rem;
+        color: var(--caption-ink);
+      }
+
+      .return-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        min-block-size: 2.75rem;
+        padding: 0.5rem 0.875rem;
+        border-radius: 0.25rem;
+        background: var(--forest);
+        color: var(--oat-paper);
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      .return-link:hover { background: var(--forest-hover); }
+      .return-link:active { background: var(--print-ink); }
+      .return-link:focus-visible { outline: 3px solid var(--forest); outline-offset: 3px; }
+      .return-link svg { flex: none; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header class="masthead">
+        <span class="wordmark">Trail Store</span>
+        <span class="status" aria-label="Error 404">404</span>
+      </header>
+      <div class="content">
+        <h1>Page not found</h1>
+        <p>This page isn’t available. Head back to Trail Store to keep exploring.</p>
+        <a class="return-link" href="https://storefront-shell.pages.dev/">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M13 8H3m0 0 4-4M3 8l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          Back to the storefront
+        </a>
+      </div>
+    </main>
+  </body>
+</html>
