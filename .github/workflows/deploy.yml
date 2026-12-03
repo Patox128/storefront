@@ -43,6 +43,13 @@ jobs:
             test -s "apps/$app/dist/remoteEntry.js"
           done
 
+      - name: Add homepage redirects for remotes
+        shell: bash
+        run: |
+          for app in checkout inspire product; do
+            printf '%s\n' '/ https://storefront-shell.pages.dev/ 302' > "apps/$app/dist/_redirects"
+          done
+
       - name: Deploy to Cloudflare Pages
         shell: bash
         env:
